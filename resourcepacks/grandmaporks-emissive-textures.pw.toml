@@ -1,0 +1,13 @@
+name = "GrandmaPork's Emissive Textures"
+filename = "GrandmaPorksEmissives-0.7.1+mc1.20-1.21.11.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "58d220bd160f9b0c68fb3e598f14eb7c4d2b5afb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7362887
+project-id = 663503

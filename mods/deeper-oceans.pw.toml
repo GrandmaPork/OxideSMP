@@ -1,0 +1,13 @@
+name = "Deeper Oceans"
+filename = "deeper-oceans-2.0.0-neoforge-1.21.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "5d61c35785b8efb1ae2530adc1ac2a62ad82029e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6668832
+project-id = 714177

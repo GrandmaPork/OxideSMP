@@ -1,0 +1,13 @@
+name = "Boulders"
+filename = "boulders-neoforge-21.1.0.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "ba7a0612ed60b757d84c05c3d223290329656e2c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6153032
+project-id = 1190527

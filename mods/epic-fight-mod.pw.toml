@@ -1,0 +1,13 @@
+name = "Epic Fight"
+filename = "epicfight-21.14.4-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f0bddf251bd7c0cd5b4a7682e3f15c1cd3a6f6da"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7345490
+project-id = 405076

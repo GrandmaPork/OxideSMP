@@ -1,0 +1,13 @@
+name = "Ecliptic Seasons - Nature's Spirit"
+filename = "EclipticSeasonsNS-1.21.1-neoforge-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "22b5c4fe26ca2f0a83f9ea4a780ceee0bce69ca4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7037685
+project-id = 1354317

@@ -1,0 +1,13 @@
+name = "Lootr (Forge & NeoForge)"
+filename = "lootr-neoforge-1.21.1-1.11.36.104.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "017d5c4ce8af8fe9e29d25e546cf0b03d26d0073"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7372215
+project-id = 361276

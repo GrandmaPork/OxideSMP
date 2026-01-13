@@ -1,0 +1,10 @@
+[
+  {
+    "timeout": 10,
+    "blockoffset": {
+      "look": true
+    },
+    "block": "minecraft:dragon_egg",
+    "fire": 20
+  }
+]

@@ -1,0 +1,13 @@
+name = "Leawind's Third Person"
+filename = "leawind_third_person-2.3.0-mc1.21-1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "f4ee15870d4dfb41907cc703baf9237c08bcb143"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6996698
+project-id = 930880

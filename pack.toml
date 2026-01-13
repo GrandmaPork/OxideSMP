@@ -1,0 +1,13 @@
+name = "Oxide SMP"
+author = "GrandmaPork"
+version = "3.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "bb7c1b6caa81e709b57b1a3de6edd3938f3743c1c0f2d78b45aa0c78ea49cc97"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.215"

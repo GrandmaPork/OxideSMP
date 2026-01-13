@@ -1,0 +1,13 @@
+name = "Visual Traveler's Titles"
+filename = "Visual Titles 1.2.1.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dbb555347d98ffda1685cd6bae7e9b3d4972ec94"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7415323
+project-id = 679106

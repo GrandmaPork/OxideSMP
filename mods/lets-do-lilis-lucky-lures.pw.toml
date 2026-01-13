@@ -1,0 +1,13 @@
+name = "[Let's Do] Lili's Lucky Lures"
+filename = "letsdo-lilis_lucky_lures-neoforge-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "83523203af214477a3346147fdc7ecd8fb5122e0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7053234
+project-id = 1197637

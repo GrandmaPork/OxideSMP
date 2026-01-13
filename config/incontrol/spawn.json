@@ -1,0 +1,61 @@
+[
+    //foundry
+    //{
+    //    "mob": "minecraft:piglin",
+    //    "structure": "dungeons_arise:foundry",
+    //    "when": "onjoin",
+    //    "result": "allow"
+    //},
+    //{
+    //    "mob": "minecraft:piglin",
+    //    "structure": "dungeons_arise:foundry",
+    //    "when": "finalize",
+    //    "result": "allow"
+    //},
+    //{
+    //    "mob": "minecraft:blaze",
+    //    "structure": "dungeons_arise:foundry",
+    //    "when": "onjoin",
+    //    "result": "allow"
+    //},
+    //{
+    //    "mob": "minecraft:blaze",
+    //    "structure": "dungeons_arise:foundry",
+    //    "when": "finalize",
+    //    "result": "allow",
+    //    "healthmultiply": 3
+    //}
+//  {
+//    "mob": "minecraft:zombie",
+//    "when": "onjoin",
+//    "result": "default"
+//  },
+//  {
+//    "mob": "minecraft:zombie",
+//    "seesky": true,
+//    "random": 0.8,
+//    "when": "onjoin",
+//    "result": "deny"
+//  },
+//  {
+//    "mob": "minecraft:skeleton",
+//    "seesky": true,
+//    "random": 0.8,
+//    "when": "onjoin",
+//    "result": "deny"
+//  },
+//  {
+//    "mob": "minecraft:spider",
+//    "seesky": true,
+//    "random": 0.8,
+//    "when": "onjoin",
+//    "result": "deny"
+//  },
+//  {
+//    "mob": "minecraft:creeper",
+//    "seesky": true,
+//    "maxlight": 0,
+//    "when": "onjoin",
+//    "result": "deny"
+//  }
+]

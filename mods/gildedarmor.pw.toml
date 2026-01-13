@@ -1,0 +1,13 @@
+name = "GildedArmor"
+filename = "gildedarmor-1.9.0+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3defad1f8935690a9dcdd70bdb36c4b9ed43ad2a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7016758
+project-id = 395953

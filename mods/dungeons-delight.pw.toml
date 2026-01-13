@@ -1,0 +1,13 @@
+name = "Dungeons Delight"
+filename = "neoforge-dungeonsdelight-1.21.1-1.4.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5c72511996f7f033a39e1d493146d4ed85911751"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7427957
+project-id = 1258923

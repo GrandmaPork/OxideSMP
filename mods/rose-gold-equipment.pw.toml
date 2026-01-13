@@ -1,0 +1,13 @@
+name = "Rose Gold Equipment"
+filename = "rosegoldequipment-1.6.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d0e3961572a61df310da942890294a7cf7534d3d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7014655
+project-id = 866610

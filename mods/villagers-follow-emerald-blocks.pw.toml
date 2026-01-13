@@ -1,0 +1,13 @@
+name = "Villagers follow Emerald Blocks"
+filename = "villagersfollowemeraldblocks-1.1.0.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "5da5fbc932979b2bf5530d1130f7826b95269e8c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5426300
+project-id = 881485

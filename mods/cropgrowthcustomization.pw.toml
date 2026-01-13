@@ -1,0 +1,13 @@
+name = "CropGrowthCustomization"
+filename = "cropgrowthcustomization-1.21.1-1.0.0neo.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "9c3779e8931f0a909ed0cf72dd98cb330c43c9c0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6939269
+project-id = 1336833

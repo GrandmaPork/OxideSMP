@@ -1,0 +1,13 @@
+name = "Better End City Loot"
+filename = "BetterEndCityLoot1.21.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "68bec42bf3c764946b292db22f45592c57353183"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6687917
+project-id = 1292876

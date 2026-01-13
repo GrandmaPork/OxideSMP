@@ -1,0 +1,13 @@
+name = "Hardmode Mining - Rarer Ores"
+filename = "hardmodeores-1.21.1-b.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9aa32bcffab09d307904628825f1828106b48a7d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6947144
+project-id = 502518

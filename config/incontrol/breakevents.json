@@ -1,0 +1,56 @@
+[
+ {
+   "playerhelditem": "minecraft:stone_pickaxe",
+   "block": "hardmodeores:richironore",
+   "message": "Requires rose gold or higher",
+   "result": "deny"
+ },
+ {
+   "playerhelditem": "minecraft:stone_pickaxe",
+   "block": "hardmodeores:richdeepslateironore",
+   "message": "Requires rose gold or higher",
+   "result": "deny"
+ },
+ {
+   "playerhelditem": "minecraft:stone_pickaxe",
+   "block": "hardmodeores:richgoldore",
+   "message": "Requires rose gold or higher",
+   "result": "deny"
+ },
+ {
+   "playerhelditem": "minecraft:stone_pickaxe",
+   "block": "hardmodeores:richdeepslategoldore",
+   "message": "Requires rose gold or higher",
+   "result": "deny"
+ },
+ {
+   "playerhelditem": "minecraft:stone_pickaxe",
+   "block": "hardmodeores:richironore",
+   "message": "Requires rose gold or higher",
+   "result": "deny"
+ },
+ {
+   "playerhelditem": "minecraft:copper_pickaxe",
+   "block": "hardmodeores:richdeepslateironore",
+   "message": "Requires rose gold or higher",
+   "result": "deny"
+ },
+ {
+   "playerhelditem": "minecraft:copper_pickaxe",
+   "block": "hardmodeores:richgoldore",
+   "message": "Requires rose gold or higher",
+   "result": "deny"
+ },
+ {
+   "playerhelditem": "minecraft:copper_pickaxe",
+   "block": "hardmodeores:richdeepslategoldore",
+   "message": "Requires rose gold or higher",
+   "result": "deny"
+ },
+ {
+   "structure": "dungeons_arise:foundry",
+   "block": "minecraft:spawner",
+   "message": "The Cog Forbids This",
+   "result": "deny"
+ }
+]

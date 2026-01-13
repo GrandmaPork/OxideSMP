@@ -1,0 +1,13 @@
+name = "AlcoCraft+"
+filename = "alcocraftplus-1.21.1-2.1.0-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "43e604df73e29d3b3c5a167cc87c5cc73fed08c3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6970453
+project-id = 847059

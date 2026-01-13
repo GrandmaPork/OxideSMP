@@ -1,0 +1,13 @@
+name = "Create: Steel Addon"
+filename = "steeladdon-0.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7943d8f56b6f4accfc93a014c689d31279c1aff7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6845991
+project-id = 1320486

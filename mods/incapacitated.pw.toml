@@ -1,0 +1,13 @@
+name = "Incapacitated"
+filename = "incapacitated-neoforge-1.21.1-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "83ea967b29eab8cfcdcba7e396496b9b46c3e156"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6921347
+project-id = 528135

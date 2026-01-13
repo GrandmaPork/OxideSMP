@@ -1,0 +1,13 @@
+name = "CraftTweaker"
+filename = "CraftTweaker-neoforge-1.21.1-21.0.35.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "83f3b549473e702bb52fae3c4f4007c944445248"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7298371
+project-id = 239197
